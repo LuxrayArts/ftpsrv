@@ -1,0 +1,18 @@
+commit d981b98252c527df2e45a91a643a50d6df5a7f84
+Author: Echo Stretch <98502641+EchoStretch@users.noreply.github.com>
+Date:   Sun Dec 6 19:19:39 2026 -0600
+
+    Added 14.40 Support
+
+diff --git a/crt/kernel.c b/crt/kernel.c
+index bd5574f..e8c46f0 100644
+--- a/crt/kernel.c
++++ b/crt/kernel.c
+@@ -569,6 +569,7 @@ __kernel_init(payload_args_t* args) {
+   case 0x14200000:
+   case 0x14220000:
+   case 0x14230000:
++  case 0x14400000:
+     KERNEL_ADDRESS_TEXT_BASE        = KERNEL_ADDRESS_DATA_BASE - 0x0CE0000;
+     KERNEL_ADDRESS_ALLPROC          = KERNEL_ADDRESS_DATA_BASE + 0x28D9EA0;
+     KERNEL_ADDRESS_SECURITY_FLAGS   = KERNEL_ADDRESS_DATA_BASE + 0x0DA4064;
